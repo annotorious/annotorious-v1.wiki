@@ -14,7 +14,7 @@ The project consists of JavaScript source code, HTML templates and CSS. The proj
              - point.js              -- [ yuma.model.geom.Point ]
              - polygon.js            -- [ yuma.model.geom.Polygon ] 
              - rectangle.js          -- [ yuma.model.geom.Rectangle ]
-          - annotation.js            -- [ yuma.model.Annotation ]
+          - annotation.js            -- [ yuma.model ]
 
        selection/
           - drag_selector.js         -- [ yuma.selection.DragSelector ]
