@@ -19,6 +19,7 @@ The project consists of JavaScript source code, HTML templates and CSS. The proj
        selection/
           - drag_selector.js         -- [ yuma.selection.DragSelector ]
 
+       - editor.js                   -- [ yuma.editor ]
        - events.js                   -- [ yuma.events ]
        - storage.js                  -- [ yuma.storage ]
 
