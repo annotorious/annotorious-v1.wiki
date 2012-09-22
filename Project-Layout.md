@@ -4,15 +4,15 @@ The project consists of JavaScript source code, HTML templates and CSS. The proj
        main.css
 
     src/
-       modules/
-          image/
-             - image_annotator.js    -- [ yuma.modules.image.ImageAnnotator ]
-             - image_viewer.js       -- [ yuma.modules.image.ImageViewer ]
-
        geometry/
           - point.js                 -- [ yuma.geom.Point ]
           - polygon.js               -- [ yuma.geom.Polygon ] 
           - rectangle.js             -- [ yuma.geom.Rectangle ]
+
+       modules/
+          image/
+             - image_annotator.js    -- [ yuma.modules.image.ImageAnnotator ]
+             - image_viewer.js       -- [ yuma.modules.image.ImageViewer ]
 
        selection/
           - drag_selector.js         -- [ yuma.selection.DragSelector ]
