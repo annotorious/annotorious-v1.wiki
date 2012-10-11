@@ -1,6 +1,6 @@
 # Annotator Plugin
 
-To use this tool as an Annotator plugin, link the yuma2.css stylesheet into the <head> of your HTML page.
+To use this tool as an Annotator plugin, link the yuma2.css stylesheet into the `` <head>`` of your HTML page.
 
     <link rel="stylesheet" type="text/css" href="yuma2.css" />
 
