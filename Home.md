@@ -1,1 +1,4 @@
-Welcome to the image-annotation-js wiki!
+# image-annotation-js
+
+* [Getting Started](Getting-Started)
+* [Developers](Project-Layout)
