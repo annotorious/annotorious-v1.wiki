@@ -1,6 +1,6 @@
 # Getting Started
 
-To make images on your Web page annotatable, you need to link the Yuma CSS and JavaScript source files into your page, and designate which images should be made annotatable. Details below:
+To make images on your Web page annotatable, you need to link the Yuma2 CSS and JavaScript source files into your page, and designate which images should be made annotatable. Details below:
 
 Step 1: __Include the library JavaScript__ file in the &lt;head&gt; of your HTML page
 
