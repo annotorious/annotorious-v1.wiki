@@ -1,4 +1,4 @@
 # image-annotation-js
 
-* [Getting Started](Getting-Started)
-* [Developers](Project-Layout)
+* [Getting Started](wiki/Getting-Started)
+* [Developers](wiki/Project-Layout)
