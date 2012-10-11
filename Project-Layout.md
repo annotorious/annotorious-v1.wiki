@@ -2,17 +2,24 @@ The project consists of JavaScript source code, HTML templates and CSS. The proj
 
     css/
        main.css
+       
+    externs/
+       okfn_annotator.js  
 
     src/
        geometry/
+          - geom.js                  -- [ yuma.geom ]
           - point.js                 -- [ yuma.geom.Point ]
           - polygon.js               -- [ yuma.geom.Polygon ] 
           - rectangle.js             -- [ yuma.geom.Rectangle ]
 
        modules/
           image/
-             - image_annotator.js    -- [ yuma.modules.image.ImageAnnotator ]
-             - image_viewer.js       -- [ yuma.modules.image.ImageViewer ]
+             - im_annotator.js       -- [ yuma.modules.image.ImageAnnotator ]
+             - im_viewer.js          -- [ yuma.modules.image.Viewer ]
+             - image_module.js       -- [ yuma.modules.image.ImageModule ]
+             - okfn_im_plugin.js     -- [ yuma.okfn.ImagePlugin ]
+          - modules.js               -- [ yuma.modules ]
 
        selection/
           - drag_selector.js         -- [ yuma.selection.DragSelector ]
@@ -20,6 +27,7 @@ The project consists of JavaScript source code, HTML templates and CSS. The proj
        - annotation.js               -- [ yuma.annotation ]
        - editor.js                   -- [ yuma.editor ]
        - events.js                   -- [ yuma.events ]
+       - popup.js                    -- [ yuma.viewer ]
        - storage.js                  -- [ yuma.storage ]
 
     templates/
