@@ -1,0 +1,17 @@
+# Plugins
+
+Yuma provides a simple plugin mechanism for extensions. You can add a plugin to Yuma using the JavaScript syntax below. The ``opt_config_options`` parameter is an optional associative array providing configuration options for the plugin. 
+
+    yuma.addPlugin('myPlugin', opt_config_options);
+    
+Please note that plugins are only supported in the standalone version of Yuma, not in the OKFN Annotator version.
+
+## Storage Plugin
+
+The _Storage Plugin_ is pre-defined plugin that is part of the standard Yuma distribution. Add the plugin in the following way:
+
+    yuma.addPlugin('YumaStorage', {
+      /** The storage server base URL **/
+      base_url: 'http://www.example.com/storage'
+    });
+
