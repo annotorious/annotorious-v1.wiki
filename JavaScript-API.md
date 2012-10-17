@@ -1,14 +1,14 @@
 # JavaScript API (Work in Progress!)
 
-Yuma provides a JavaScript API you can use to add/remove/change annotations, hook into Yuma's event lifecycle, etc. All functionality is exposed via a global ``yuma`` object.
+Yuma provides a JavaScript API you can use to add/remove/change annotations, hook into Yuma's event lifecycle, etc. All functionality is exposed via a global ``YUMA`` object. (Upper-case is important!)
 
 ## Getting, Adding and Removing Annotations
 
-    yuma.getAnnotations(opt_image_src);
+    YUMA.getAnnotations(opt_image_src);
 
 Returns the annotations currently on the page. The return type is an array of annotations. Use the optional ``opt_image_src`` parameter to get only the annotations for the image with the specified URL.
 
-    yuma.addAnnotation({
+    YUMA.addAnnotation({
       /** The URL of the image where the annotation should go **/
       src : 'http://www.example.com/myimage.jpg',
      
@@ -27,11 +27,10 @@ Returns the annotations currently on the page. The return type is an array of an
    
 Creates a new annotation and adds it to the page.
 
-    yuma.removeAnnotation(annotation);
+    YUMA.removeAnnotation(annotation);
     
 Removes an annotation from the page.
 
 ## Yuma Lifecycle Events
 
 TODO
-
