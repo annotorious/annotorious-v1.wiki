@@ -6,12 +6,11 @@ Yuma provides a simple plugin mechanism for extensions. You can add a plugin to 
     
 __Please note that plugins are only supported in the standalone version of Yuma, not in the OKFN Annotator version.__
 
-## Storage Plugin
+## ElasticSearch Plugin
 
-The _Storage Plugin_ is a pre-defined plugin that is part of the standard Yuma distribution. Add the plugin in the following way:
+The _ElasticSearch Plugin_ is a pre-defined plugin that is part of the standard Yuma distribution. It can be used to persist annotations in a vanilla [ElasticSearch](http://www.elasticsearch.org/) installation Add the plugin in the following way:
 
     yuma.addPlugin('YumaStorage', {
       /** The storage server base URL **/
       base_url: 'http://www.example.com/storage'
     });
-
