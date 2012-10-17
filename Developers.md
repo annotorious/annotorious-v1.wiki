@@ -13,11 +13,15 @@ We're using Google's [Closure Tools](http://developers.google.com/closure/). I r
 
 ### The Image Module
 
+TODO move into a separate page
+
 * Image Annotator
 
 * Image Viewer
 
 * OKFN Image Annotation Plugin
+
+## The Event Broker
 
 ## Yuma GUI Widgets
 
