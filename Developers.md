@@ -32,3 +32,5 @@ TODO move into a separate page
 ## Selectors
 
 ## JavaScript API
+
+## Yuma Plugins
