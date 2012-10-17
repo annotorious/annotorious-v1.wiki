@@ -1,5 +1,7 @@
 # image-annotation-js
 
+__Our Wiki is work in progress!__
+
 * [Getting Started](wiki/Getting-Started)
 * [Annotator Plugin](wiki/Annotator-Plugin)
 * [Developers](wiki/Developers)
