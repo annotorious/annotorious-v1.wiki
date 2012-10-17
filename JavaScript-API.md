@@ -1,6 +1,6 @@
 # JavaScript API (Work in Progress!)
 
-Yuma provides a JavaScript API. You can use it to programmatically add/remove/change annotations, hook into Yuma's lifecycle events, etc. All functionality is exposed via a global ``yuma`` object.
+Yuma provides a JavaScript API you can use to add/remove/change annotations, hook into Yuma's event lifecycle, etc. All functionality is exposed via a global ``yuma`` object.
 
 ## Getting, Adding and Removing Annotations
 
