@@ -13,10 +13,16 @@ We're using Google's [Closure Tools](http://developers.google.com/closure/). I r
 
 ### The Image Module
 
-## GUI Components
+* Image Annotator
+
+* Image Viewer
+
+* OKFN Image Annotation Plugin
+
+## Yuma GUI Widgets
 
 ### The Editor
 
 ### The Popup
 
-## 
+## Selectors
