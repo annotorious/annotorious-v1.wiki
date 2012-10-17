@@ -26,3 +26,5 @@ We're using Google's [Closure Tools](http://developers.google.com/closure/). I r
 ### The Popup
 
 ## Selectors
+
+## JavaScript API
