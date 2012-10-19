@@ -1,12 +1,12 @@
 # Annotator Plugin
 
-To use this tool as an Annotator plugin, link the yuma2.css stylesheet into the `` <head>`` of your HTML page.
+To use Annotorious as a plugin to the [OKFN Annotator](http://okfnlabs.org/annotator/) Web annotation system, link the annotorious.css stylesheet into the `` <head>`` of your HTML page.
 
-    <link rel="stylesheet" type="text/css" href="yuma2.css" />
+    <link rel="stylesheet" type="text/css" href="annotorious.css" />
 
-Include the yuma2.plugin.min.js script at the end of the document ``<body>``. Set up the annotator as usual, and add the Yuma Plugin by calling ``.annotator('addPlugin', 'YumaImagePlugin')``. Example:
+Include the annotorious.okfn.js script at the end of the document ``<body>``. Set up Annotator as usual, and add the Annotorious Plugin by calling ``.annotator('addPlugin', 'AnnotoriousImagePlugin')``. Example:
 
-    <script type="text/javascript" src="yuma2.min.js"></script>
+    <script type="text/javascript" src="annotorious.okfn.js"></script>
     <script>
-      $(document.body).annotator().annotator('addPlugin', 'YumaImagePlugin');
+      $(document.body).annotator().annotator('addPlugin', 'AnnotoriousImagePlugin');
     </script>
