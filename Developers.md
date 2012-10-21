@@ -28,6 +28,12 @@ To build the minified JavaScript for the Annotorious OKFN Annotator plugin, run
 
     java -jar plovr/plovr.jar build okfn_plugin.json > annotorious.okfn.js
 
+## Developing Annotorious Plugins
+
+Information on how you can develop plugins to Annotorious are here:
+
+* [Developing Plugins](Developing-Plugins)
+
 ## Understanding the Code
 
 Information to help you find your way around the source code is available on these Wiki pages:
