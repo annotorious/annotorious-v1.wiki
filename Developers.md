@@ -12,7 +12,7 @@ In the project directory, run
 
     java -jar plovr/plovr.jar serve standalone.json
 
-This will serve the compiled JavaScript code (for the Annotorious standalone version) on an embedded server. Open ``index_standalone.html`` for a test page that uses this code. Changes you make to the code will be active as soon as you refresh the browser page. If you want to hack on the OKFN Annotator plugin version of Annotorious, run
+This will serve the compiled JavaScript code (for the Annotorious standalone version) on an embedded server. Simply open ``index_standalone.html`` for a test page that uses it. Any change you make to the code will be effective immediately, as soon as you refresh the test page in your browser. If you want to hack on the OKFN Annotator plugin version of Annotorious, run
 
     java -jar plovr/plovr.jar serve okfn_plugin.json 
 
