@@ -1,5 +1,6 @@
 # TODOs (almost in order of priority...)
 
+* Cleanup CSS class naming
 * Attach storage according to [OKFN Annotator Store](http://github.com/okfn/annotator/wiki/Storage protocol)
 * Expose the most relevant JS methods to the outside world: addAnnotation, removeAnnotation, addHandler, new ImageAnnotator(image)
 * Should we add the stylesheet via JS? Would make Yuma integration a 1-liner!
