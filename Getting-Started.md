@@ -1,28 +1,6 @@
 # Getting Started
 
-To make images on your Web page annotatable, you need to link the Annotorious CSS and JavaScript source files into your page, and designate which images should be made annotatable. Details below:
+Annotorious is a JavaScript image annotation library. Link the Annotorious source files (CSS and JavaScript) into an existing HTML page, and Annotorious automatically enhances images inside this page with an interactive drawing and commenting tool. Annotorious is available in two versions: as a standard 'standalone' version, and as a plugin for the [Annotator Web annotation system by the Open Knowledge Foundation](http://okfnlabs.org/annotator/). Annotorious is still in alpha stage. We highly appreciate your feedback and active help in developing it further! Instructions on how to set up Annotorious are available here:
 
-Step 1: __Include the library JavaScript__ file in the &lt;head&gt; of your HTML page
-
-    <head>
-      ...
-      <script type="text/javascript" src="annotorious.min.js"></script>
-      ...
-    </head>
-
-Step 2: __Include the library CSS stylesheet__ in the &lt;head&gt; of your HTML page
-
-    <head>
-      ...
-      <link rel="stylesheet" type="text/css" href="css/annotorious.css" />
-      <script type="text/javascript" src="yuma2.min.js"></script>
-      ...
-    </head>  
-
-Step 3: __Mark the images to be annotatable__ using the 'annotatable' CSS class.
-
-    <body>
-      ...
-      <img class="annotatable" src="myimage.jpg">
-      ...
-    </body>
+* [Getting Started with the Standalone Version of Annotorious](wiki/Getting-Started:-Annotorious-Standalone-Version)
+* [Getting Started with the OKFN Annotator Plugin Version](wiki/Getting-Started:-Annotator-Plugin)
