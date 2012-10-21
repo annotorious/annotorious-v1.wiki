@@ -1,9 +1,5 @@
 # Home
 
-__Our Wiki is work in progress!__
-
-## Table of Contents
-
 * [Getting Started](wiki/Getting-Started)
 * [Annotator Plugin](wiki/Annotator-Plugin)
 * [JavaScript API](wiki/JavaScript-API)
