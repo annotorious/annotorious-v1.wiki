@@ -4,7 +4,7 @@ Annotorious makes heavy use of the [Google Closure Library](http://developers.go
 
 To get started quickly, I recommend using the [plovr](http://plovr.com/) build tool. Plovr includes all necessary Closure library dependencies, and is packaged into the Annotorious source code project in the ``plovr`` folder. So there's no need for a separate download or installation. The only pre-requisite is that Java needs to be installed on your system.
 
-_Note: the version of plovr I included in this repository is the February 2012 release ([plovr-4b3caf2b7d84.jar](http://code.google.com/p/plovr/downloads/detail?name=plovr-4b3caf2b7d84.jar&can=2)._
+_Note: the version of plovr I included in this repository is the February 2012 release ([plovr-4b3caf2b7d84.jar](http://code.google.com/p/plovr/downloads/detail?name=plovr-4b3caf2b7d84.jar&can=2))._
 
 ## Hacking on Annotorious 
 
