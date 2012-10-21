@@ -16,7 +16,7 @@ This will serve the compiled Annotorious JavaScript code (standalone version) on
 
     java -jar plovr/plovr.jar serve okfn_plugin.json 
 
-instead, and open the OKFN Plugin test page ``index_okfn.html`` in your browser.
+and open the OKFN Plugin test page ``index_okfn.html`` in your browser.
 
 ## Building Minified JavaScript
 
