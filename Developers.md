@@ -32,7 +32,7 @@ To build the minified JavaScript for the Annotorious OKFN Annotator plugin, run
 
 Further information to help you find your way around the source code is available on these Wiki pages:
 
-* [Project Layout](wiki/Project-Layout.md)
-* [A Guided Tour of the Annotorious Source Code](wiki/A-Guided-Tour-of-the-Annotorious-Source-Code.md)
-* [Future Work/TODOs](TODOs.md)
+* [Project Layout](wiki/Project-Layout)
+* [A Guided Tour of the Annotorious Source Code](wiki/A-Guided-Tour-of-the-Annotorious-Source-Code)
+* [Future Work/TODOs](TODOs)
 
