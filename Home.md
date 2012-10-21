@@ -1,7 +1,7 @@
 # Home
 
 * [Getting Started](wiki/Getting-Started)
-  * [Getting Started with the Standalone Version of Annotorious](wikie/Getting Started)
+  * [Getting Started with the Standalone Version of Annotorious](wiki/Getting Started)
   * [Getting Started with the OKFN Annotator Plugin Version](wiki/Annotator-Plugin)
 * [Annotorious Plugins](wiki/Plugins)
 * [The Annotorious JavaScript API](wiki/JavaScript-API)
