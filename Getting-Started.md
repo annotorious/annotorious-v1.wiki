@@ -7,7 +7,7 @@ Annotorious is available in two versions: as a standard 'standalone' version, an
 * [Getting Started with the Standalone Version of Annotorious](wiki/Getting-Started:-Annotorious-Standalone-Version)
 * [Getting Started with the OKFN Annotator Plugin Version](wiki/Getting-Started:-Annotator-Plugin)
 
-We are putting up live demos of the current state of development here:
+There are live demos of the two versions in action here:
 
 * [Live Demo of the Annotorious standalone version]()
 * [Live Demo of the OKFN Annotator plugin version]()
