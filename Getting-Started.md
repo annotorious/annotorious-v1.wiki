@@ -9,5 +9,5 @@ Annotorious is available in two versions: as a standard 'standalone' version, an
 
 There are live demos of the two versions in action here:
 
-* [Live Demo of the Annotorious standalone version]()
-* [Live Demo of the OKFN Annotator plugin version]()
+* [Live Demo of the Annotorious standalone version](http://yuma-js.github.com/yuma2.html)
+* [Live Demo of the OKFN Annotator plugin version](http://yuma-js.github.com/okfn_plugin.html)
