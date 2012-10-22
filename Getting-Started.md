@@ -1,6 +1,6 @@
 # Getting Started
 
-Annotorious is a JavaScript image annotation library. Link the Annotorious source files (CSS and JavaScript) into an existing HTML page, and Annotorious automatically enhances images inside this page with an interactive drawing and commenting tool.
+Annotorious is a JavaScript image annotation library. Link the Annotorious source files (CSS and JavaScript) into an existing HTML page, and images inside this page will automatically be enhanced with an interactive drawing and commenting tool.
 
 Annotorious is available in two versions: as a standard 'standalone' version, and as a plugin for the [Annotator Web annotation system by the Open Knowledge Foundation](http://okfnlabs.org/annotator/).
 
