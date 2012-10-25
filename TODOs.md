@@ -1,6 +1,7 @@
 # TODOs (almost in order of priority...)
 
 * Cleanup CSS class naming
+* Clean up popup event lifecycle - there should be a 'beforePopupHidden' and a 'popupHidden' event. Right now things are a little messy
 * Attach storage according to [OKFN Annotator Store](http://github.com/okfn/annotator/wiki/Storage protocol)
 * Expose the most relevant JS methods to the outside world: addAnnotation, removeAnnotation, addHandler, new ImageAnnotator(image)
 * Should we add the stylesheet via JS? Would make Yuma integration a 1-liner!
