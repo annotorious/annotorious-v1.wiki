@@ -1,4 +1,4 @@
-# Getting Started: Annotorious Standalone Version
+# Getting Started - Standalone Version
 
 Release (or preview) packages for the latest versions of Annotorious are available in the
 [Downloads Section](/annotorious/annotorious/downloads). Be sure to pick a ZIP archive that has
