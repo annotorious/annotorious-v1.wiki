@@ -5,9 +5,9 @@ Release (or preview) packages for the latest versions of Annotorious are availab
 'standalone' in the name. 
 
 * Unzip the contents of the package on your server
-* Link the __Annotorious JavaScript__ file into the &lt;head&gt; of your Web pages
 * Link the __Annotorious CSS file__ into the &lt;head&gt; of your Web pages
-* Designate which __images should be made annotatable__ using a pre-defined ``annotatable`` CSS class
+* Link the __Annotorious JavaScript__ file into the &lt;head&gt; of your Web pages
+* Designate which __images should be made annotatable__ using the pre-defined ``annotatable`` CSS class
 
 Example:
 
