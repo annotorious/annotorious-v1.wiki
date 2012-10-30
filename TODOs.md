@@ -3,8 +3,8 @@
 * Cleanup CSS class naming
 * Attach storage according to [OKFN Annotator Store](http://github.com/okfn/annotator/wiki/Storage protocol)
 * Expose the most relevant JS methods to the outside world: addAnnotation, removeAnnotation, addHandler, new ImageAnnotator(image)
-* Should we add the stylesheet via JS? Would make Yuma integration a 1-liner!
-* Make Yuma2 work on pages with dynamically loaded images (e.g. image carousels)
+* Should we add the stylesheet via JS? Would make Annotorious integration a 1-liner!
+* Make Annotorious work on pages with dynamically loaded images (e.g. image carousels)
 * Editing existing annotations
 * Make selection move/resizable after it is created
 * OpenLayers and/or Seadragon AJAX support
