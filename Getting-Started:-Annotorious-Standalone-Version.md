@@ -2,7 +2,7 @@
 
 Release (or preview) packages for the latest versions of Annotorious are available in the
 [Downloads Section](/annotorious/annotorious/downloads). Be sure to pick a ZIP archive that has
-'standalone' in the name. 
+_standalone_ in the name. 
 
 * Unzip the contents of the package on your server
 * Link the __Annotorious CSS file__ into the &lt;head&gt; of your Web pages
