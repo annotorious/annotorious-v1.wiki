@@ -4,7 +4,7 @@ Annotorious is a JavaScript image annotation library. Link the Annotorious sourc
 
 Annotorious is available in two versions: as a standard 'standalone' version, and as a plugin for the [Annotator Web annotation system](http://okfnlabs.org/annotator/). Setup instructions are available here:
 
-* [Getting Started with the Standalone Version of Annotorious](/Getting-Started:-Annotorious-Standalone-Version)
+* [Getting Started with the Standalone Version of Annotorious](/wiki/Getting-Started:-Annotorious-Standalone-Version)
 * [Getting Started with the OKFN Annotator Plugin Version](/Getting-Started:-Annotator-Plugin)
 
 There are live demos of the two versions in action here:
