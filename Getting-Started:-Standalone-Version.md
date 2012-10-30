@@ -24,7 +24,7 @@ Example:
 
 
 __Note:__ Instead of hosting the Annotorious source files yourself, you may also hot-link to the
-latest versions on our server:
+latest versions on the Annotorious site:
 
 [http://annotorious.github.com/latest/annotorious.min.js](http://annotorious.github.com/latest/annotorious.min.js)  
 [http://annotorious.github.com/latest/annotorious.css](http://annotorious.github.com/latest/annotorious.css)
