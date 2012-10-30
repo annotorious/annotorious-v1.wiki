@@ -7,7 +7,7 @@ Alternatively, you can hot-link to the latest versions on our server:
 [http://annotorious.github.com/latest/annotorious.min.js](http://annotorious.github.com/latest/annotorious.min.js)  
 [http://annotorious.github.com/latest/annotorious.css](http://annotorious.github.com/latest/annotorious.css)
 
-To set up Annotorious on your own Website, you need to __link the Annotorious JavaScript and CSS files into the &lt;head&gt; of your Web pages__, and __designate which images should be made annotatable__ using a pre-defined ´´annotatable´´ CSS class. See the HTML snippet below for an example:
+To set up Annotorious on your own Website, you need to __link the Annotorious JavaScript and CSS files into the &lt;head&gt; of your Web pages__, and __designate which images should be made annotatable__ using a pre-defined ``annotatable`` CSS class. See the HTML snippet below for an example:
 
     <html>
       <head>
