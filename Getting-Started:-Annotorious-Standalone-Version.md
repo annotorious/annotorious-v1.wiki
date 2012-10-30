@@ -4,8 +4,7 @@ Release (or preview) packages for the latest versions of Annotorious are availab
 
 Alternatively, you can also hot-link to the latest versions on our server:
 
-[http://annotorious.github.com/latest/annotorious.min.js](http://annotorious.github.com/latest/annotorious.min.js)
-
+[http://annotorious.github.com/latest/annotorious.min.js](http://annotorious.github.com/latest/annotorious.min.js)  
 [http://annotorious.github.com/latest/annotorious.css](http://annotorious.github.com/latest/annotorious.css)
 
 To set up the standalone version of annotorious you need to link the Annotorious CSS and JavaScript source files into your page, and designate which images should be made annotatable. Details below:
