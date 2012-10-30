@@ -1,6 +1,9 @@
 # Getting Started: Annotorious Standalone Version
 
-Release (or preview) packages for the latest versions of Annotorious are available in the [Downloads Section](/annotorious/annotorious/downloads). Be sure to pick the ZIP archive that has 'standalone' in the name. Unzip the contents of the package on your server, and link the Annotorious source files into your page (details below).
+Release (or preview) packages for the latest versions of Annotorious are available in the
+[Downloads Section](/annotorious/annotorious/downloads). Be sure to pick a ZIP archive that has
+'standalone' in the name. Unzip the contents of the package on your server, and link the Annotorious
+source files into your page (details below).
 
 Alternatively, you can hot-link to the latest versions on our server:
 
