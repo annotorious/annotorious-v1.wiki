@@ -1,1 +1,1 @@
-* Version 0.1 (October 30, 2012): First stable standalone image annotation version, Alpha OKFN Annotator plugin
+* __Version 0.1__ _October 30, 2012_: First stable standalone image annotation version, Alpha OKFN Annotator plugin
