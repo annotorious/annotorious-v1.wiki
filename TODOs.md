@@ -1,17 +1,21 @@
 # TODOs (almost in order of priority...)
 
+This page lists the major TODOs to be addressed. There may be some overlap with the [issues listed in our issue tracker](https://github.com/annotorious/annotorious/issues?state=open). But in general, the TODOs represent more of a general 'roadmap', while the issues represent more immediate bugs or upcoming enhancements. 
+
 * Cleanup CSS class naming
+* Annotorious event system needs a little pruning/cleanup
+* OpenLayers support
 * Attach storage according to [OKFN Annotator Store](http://github.com/okfn/annotator/wiki/Storage protocol)
-* Expose the most relevant JS methods to the outside world: addAnnotation, removeAnnotation, addHandler, new ImageAnnotator(image)
 * Should we add the stylesheet via JS? Would make Annotorious integration a 1-liner!
 * Make Annotorious work on pages with dynamically loaded images (e.g. image carousels)
-* Editing existing annotations
+* Editing of existing annotations
 * Make selection move/resizable after it is created
-* OpenLayers and/or Seadragon AJAX support
+* Seadragon AJAX support
 * Make soft fade effects work on Internet Explorer
 * Implement Point and Polygon shape selection
 * Implement freehand draw selection
 * Add support for the [toponym selection tool](http://github.com/rsimon/toponymotator)
+* ~~Expose the most relevant JS methods to the outside world~~ __DONE__
 * ~~Clean up popup event lifecycle~~ __DONE__
 * ~~Make MOUSE_OVER/OUT_OF_ANNOTATABLE_MEDIA events fire properly~~ __DONE__
 * ~~Refactor 'Popup' into separate class~~ __DONE__
