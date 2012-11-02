@@ -12,3 +12,4 @@ Annotorious is a JavaScript image annotation library. Link the Annotorious sourc
   * [Project Layout](wiki/Project-Layout)
   * [A Guided Tour of the Annotorious Source Code](wiki/A-Guided-Tour-of-the-Annotorious-Source-Code)
   * [Future Work/TODOs](wiki/TODOs)
+* [Annotorious Version History](wiki/Version-History)
