@@ -1,6 +1,6 @@
 # TODOs (almost in order of priority...)
 
-This page lists the major TODOs to be addressed. There may be some overlap with the [issues listed in our issue tracker](https://github.com/annotorious/annotorious/issues?state=open). But in general, the TODOs represent more of a general 'roadmap', while the issues represent more immediate bugs or upcoming enhancements. 
+This page lists the major upcoming TODOs for Annotorious. There may be some overlap with the [issues listed in our issue tracker](https://github.com/annotorious/annotorious/issues?state=open). But in general, this page is more about general 'housekeeping' issues to be addressed at some point, as well as longer-term roadmap issues (whereas the issues in the tracker are usually immediate bugs or upcoming enhancements). 
 
 * Cleanup CSS class naming
 * Annotorious event system needs a little pruning/cleanup
