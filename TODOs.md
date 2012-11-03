@@ -24,10 +24,10 @@ This page lists the major upcoming TODOs for Annotorious. There may be some over
 * ~~Make Yuma2 work on pages with multiple images~~ __DONE__
 * ~~Make Yuma2 work on pages with floating/flexible layouts~~ __DONE__
 * ~~Deleting existing annotations~~ __DONE__
-* ~~Create an OKFN Annotator Plugin wrapper~~ __DONE__ (but very alpha)
+* ~~Create an OKFN Annotator Plugin wrapper~~ __DONE__
 * ~~Change the way activation works: activation no longer via JavaScript but via a CSS class~~ __DONE__
-* ~~Popup annotation text bubble~~ __DONE__ (but needs some style)
-* ~~Popup annotation create/edit form~~ __DONE__ (but needs some style)
+* ~~Popup annotation text bubble~~ __DONE__
+* ~~Popup annotation create/edit form~~ __DONE__
 * ~~Clean up namespacing (it's a bit messy after the last refactoring)~~ __DONE__
-* ~~Central event bus/event broker to keep code tidy~~ __DONE__ (but needs fix to work with multiple annotatable images!)
+* ~~Central event bus/event broker to keep code tidy~~ __DONE__
 * ~~Custom mouseover/mouseout events for annotation shapes~~ __DONE__
