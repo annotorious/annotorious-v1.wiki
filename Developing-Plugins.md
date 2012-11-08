@@ -1,4 +1,4 @@
-Annotorious provides a plugin mechanism you can use to modify and extend it in all sorts of ways. The mechanism is still under
+The plugin mechanism allows you to modify and extend Annotorious in all sorts of ways. The mechanism is still under
 development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know more.) Through plugins, you will be able
 to do things such as:
 
