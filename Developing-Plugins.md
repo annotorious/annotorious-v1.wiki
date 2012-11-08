@@ -13,6 +13,11 @@ to do things such as:
 
 ## Hello World
 
-In this short tutorial, we will create a plugin that adds a cool _Hello World_ label to Annotorious' annotation popup bubble.
+In this short tutorial, we will create a plugin that adds a _Hello World_ label to Annotorious' annotation popup bubble.
 
-TODO... 
+    annotorious.plugin.HelloWorldPlugin = function(opt_config_options) { }
+
+    annotorious.plugin.HelloWorldPlugin.prototype.initPlugin = function(anno) {
+      anno.addPopupField('<em>Hello World</em>');
+    }
+
