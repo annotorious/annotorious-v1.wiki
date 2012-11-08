@@ -7,6 +7,8 @@ to do things such as:
 
 * Connect different storage backends. (E.g. differnent flavours of REST backends, or local storage in the browser.)
 
+* Add additional selection tools, such as a freehand selection tool.
+
 * ... 
 
 ## Hello World
