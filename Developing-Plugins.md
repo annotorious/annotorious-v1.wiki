@@ -2,7 +2,7 @@ Annotorious provides a plugin mechanism you can use to modify and extend it in a
 development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know more.) Through plugins, you will be able
 to do things such as:
 
-* Modify or extend the annotation editor and mouseover-hover popup. (E.g. add UI components for creating and showing tags,
+* Modify or extend the annotation editor and mouseover-hover popup. (E.g. add UI components for creating and displaying tags,
   or integrate a text formatter to render markdown-formatted annotations.)
 
 * Connect different storage backends. (E.g. differnent flavours of REST backends, or local storage in the browser.)
