@@ -26,6 +26,6 @@ This short example is a plugin that adds a _Hello World_ label to Annotorious' a
       popup.addField('<em>Hello World</em>');
     }
 
-## Example 2: The _Bold_ Plugin
+## Example 2: The _Italic_ Plugin
 
-This short example shows how you can modify the contents of the original popup (instead of adding an additional field). The plugin will render the contents bold.
+This short example shows how you can modify the contents of the original popup (instead of adding an additional field). The plugin will render the contents in italic font. (Just for the sake of the example - obviously there's an easier way to do this via CSS...)
