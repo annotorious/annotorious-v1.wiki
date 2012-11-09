@@ -18,6 +18,10 @@ In this short tutorial, we will create a plugin that adds a _Hello World_ label 
     annotorious.plugin.HelloWorldPlugin = function(opt_config_options) { }
 
     annotorious.plugin.HelloWorldPlugin.prototype.initPlugin = function(anno) {
-      anno.addPopupField('<em>Hello World</em>');
+      // Add initialization code here
     }
 
+    annotorious.plugin.HelloWorldPlugin.prototype.onPopupInit = function(popup) {
+      // A Field can be an HTML string or a function(annotation) that returns a string
+      popup.addField('<em>Hello World</em>');
+    }
