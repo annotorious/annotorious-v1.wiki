@@ -11,7 +11,7 @@ to do things such as:
 
 * ... 
 
-## Hello World
+## Hello World Plugin
 
 This short example is a plugin that adds a _Hello World_ label to Annotorious' annotation popup bubble.
 
@@ -25,3 +25,7 @@ This short example is a plugin that adds a _Hello World_ label to Annotorious' a
       // A Field can be an HTML string or a function(annotation) that returns a string
       popup.addField('<em>Hello World</em>');
     }
+
+## Bold Plugin
+
+This short example shows how you can modify the contents of the original popup (instead of adding an additional field). The plugin will render the contents bold.
