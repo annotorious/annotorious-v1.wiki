@@ -12,7 +12,7 @@ development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know 
 
 ## Example 1: Hello World
 
-This short example is a plugin that adds a _Hello World_ label to Annotorious' annotation popup bubble.
+This short example plugin adds a _Hello World_ label to Annotorious' annotation popup bubble.
 
     annotorious.plugin.HelloWorldPlugin = function(opt_config_options) { }
 
