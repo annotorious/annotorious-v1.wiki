@@ -1,6 +1,5 @@
-The plugin mechanism allows you to modify and extend Annotorious in all sorts of ways. The mechanism is still under
-development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know more.) Through plugins, you will be able
-to do things such as:
+Plugins allow you to modify and extend Annotorious in all sorts of ways. The Plugin API is still under
+development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know more.) Through plugins, you will be able to do things such as:
 
 * Modify or extend the annotation editor and mouseover-hover popup. (E.g. add UI components for creating and displaying tags,
   or integrate a text formatter to render markdown-formatted annotations.)
