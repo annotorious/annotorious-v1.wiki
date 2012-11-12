@@ -1,18 +1,19 @@
-Plugins allow you to modify and extend Annotorious in all sorts of ways. The Plugin API is still under
-development. ([Get in touch](mailto:rainer.simon@ait.ac.at) if you want to know more.) Through plugins, you will be able to do things such as:
+Plugins enable you to modify and extend Annotorious in all sorts of ways. Right now, the Plugin API is still under development, so not all things work just yet. But in general, you will be able to do things such as:
 
-* Modify or extend the annotation editor and mouseover-hover popup. (E.g. add UI components for creating and displaying tags,
-  or integrate a text formatter to render markdown-formatted annotations.)
+* Modify or extend the annotation info-window popups (works already) and the editor (will work soon - 50%
+  complete). Example use cases could be: additional UI components for adding _tags_ to annotations, or the
+  integration of a text formatter to render markdown- or HTML-formatted annotations.
 
-* Connect different storage backends. (E.g. differnent flavours of REST backends, or local storage in the browser.)
+* Hook into the Annotorious event lifecycle, e.g. intercept annotation 'save' and 'delete' events (will
+  work soon - 50% complete). A typical use case for this would be to connect different types of storage
+  backends, such as different flavours of REST backends or local storage.
 
-* Add additional selection tools, such as a freehand selection tool.
-
-* ... 
+* Add additional selection tools, such as a freehand selection tool (not yet available).
 
 ## Example 1: Hello World
 
-This short example plugin adds a _Hello World_ label to Annotorious' annotation popup bubble.
+This short example plugin adds an additional label to Annotorious' annotation popup bubble, which displays
+a _Hello World_ message, and the number of characters of the annotation text.
 
     annotorious.plugin.HelloWorldPlugin = function(opt_config_options) { }
 
@@ -22,7 +23,9 @@ This short example plugin adds a _Hello World_ label to Annotorious' annotation 
 
     annotorious.plugin.HelloWorldPlugin.prototype.onPopupInit = function(popup) {
       // A Field can be an HTML string or a function(annotation) that returns a string
-      popup.addField('<em>Hello World</em>');
+      popup.addField(function(annotation) { 
+        return '<em>Hello World: ' + annotation.text.length + '</em>'
+      });
     }
 
 ## Example 2: The _Italic_ Plugin
