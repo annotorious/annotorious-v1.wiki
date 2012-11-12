@@ -8,7 +8,7 @@ Plugins enable you to modify and extend Annotorious in all sorts of ways. Right 
   (will work soon - 50% complete). A typical use case for this would be to connect different types of
   storage backends, such as different flavours of REST backends or local storage.
 
-* Add __additional selection tools and shape types__, such as freehand selection (not possible yet).
+* Add __additional selection tools and shape types__, such as freehand selection (not supported yet).
 
 ## Example 1: Hello World
 
