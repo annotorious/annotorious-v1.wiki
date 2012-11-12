@@ -24,7 +24,7 @@ a _Hello World_ message, and the number of characters of the annotation text.
     annotorious.plugin.HelloWorldPlugin.prototype.onPopupInit = function(popup) {
       // A Field can be an HTML string or a function(annotation) that returns a string
       popup.addField(function(annotation) { 
-        return '<em>Hello World: ' + annotation.text.length + '</em>'
+        return '<em>Hello World: ' + annotation.text.length + ' chars</em>'
       });
     }
 
