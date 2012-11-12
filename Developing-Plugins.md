@@ -18,7 +18,7 @@ a _Hello World_ message, and the number of characters of the annotation text.
     annotorious.plugin.HelloWorldPlugin = function(opt_config_options) { }
 
     annotorious.plugin.HelloWorldPlugin.prototype.initPlugin = function(anno) {
-      // Add initialization code here
+      // Add initialization code here, if needed (or just skip this method if not)
     }
 
     annotorious.plugin.HelloWorldPlugin.prototype.onPopupInit = function(popup) {
