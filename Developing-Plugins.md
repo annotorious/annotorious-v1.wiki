@@ -1,7 +1,7 @@
 Plugins enable you to modify and extend Annotorious in all sorts of ways. Right now, the Plugin API is still under development, so not all things work just yet. But in general, you will be able to do things such as:
 
 * __Modify or extend the annotation info-window popups__ (works already) __and the editor__ (will work
-  soon - 50% complete). Example use cases could be: additional UI components for adding _tags_ to
+  soon - 50% complete). Basic use cases could be: additional UI components for adding _tags_ to
   annotations, or the integration of a text formatter to render markdown- or HTML-formatted annotations.
 
 * __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'save' and 'delete' events
