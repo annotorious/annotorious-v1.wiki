@@ -30,7 +30,3 @@ a _Hello World_ message, and the number of characters of the annotation text.
 
     // Add the plugin like so
     anno.addPlugin('HelloWorldPlugin', {});
-
-## Example 2: The _Italic_ Plugin
-
-This short example shows how you can modify the contents of the original popup (instead of adding an additional field). The plugin will render the contents in italic font. (Just for the sake of the example. Obviously there's an easier way to do this via CSS...)
