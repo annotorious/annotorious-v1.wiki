@@ -1,14 +1,14 @@
 Plugins enable you to modify and extend Annotorious in all sorts of ways. Right now, the Plugin API is still under development, so not all things work just yet. But in general, you will be able to do things such as:
 
-* __Modify or extend the annotation info-window popups__ (works already) and the editor (will work soon - 50%
-  complete). Example use cases could be: additional UI components for adding _tags_ to annotations, or the
-  integration of a text formatter to render markdown- or HTML-formatted annotations.
+* __Modify or extend the annotation info-window popups__ (works already) __and the editor__ (will work
+  soon - 50% complete). Example use cases could be: additional UI components for adding _tags_ to
+  annotations, or the integration of a text formatter to render markdown- or HTML-formatted annotations.
 
-* Hook into the Annotorious event lifecycle, e.g. intercept annotation 'save' and 'delete' events (will
-  work soon - 50% complete). A typical use case for this would be to connect different types of storage
-  backends, such as different flavours of REST backends or local storage.
+* __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'save' and 'delete' events
+  (will work soon - 50% complete). A typical use case for this would be to connect different types of
+  storage backends, such as different flavours of REST backends or local storage.
 
-* Add additional selection tools, such as a freehand selection tool (not yet available).
+* Add __additional selection tools and shape types__, such as freehand selection (not available yet).
 
 ## Example 1: Hello World
 
