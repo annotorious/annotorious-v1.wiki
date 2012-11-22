@@ -3,6 +3,7 @@ Plugins enable you to modify and extend Annotorious in all sorts of ways. Right 
 * __Modify or extend the annotation info-window popups and the editor__ (works already). Basic
   use cases could be: additional UI components for adding _tags_ to
   annotations, or the integration of a text formatter to render markdown- or HTML-formatted annotations.
+  (Also see [similar plugins for the Annotator Web annotation system](https://github.com/okfn/annotator/tree/master/src/plugin) for reference.)
 
 * __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'save' and 'delete' events
   (works already). A typical use case for this would be to connect different types of
