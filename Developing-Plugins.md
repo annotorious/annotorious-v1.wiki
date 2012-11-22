@@ -5,7 +5,7 @@ Plugins enable you to modify and extend Annotorious in all sorts of ways. Right 
   annotations, or the integration of a text formatter to render markdown- or HTML-formatted annotations.
   (Also see [similar plugins for the Annotator Web annotation system](https://github.com/okfn/annotator/tree/master/src/plugin) for reference.)
 
-* __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'save' and 'delete' events
+* __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'create' and 'remove' events
   (works already). A typical use case for this would be to connect different types of
   storage backends, such as different flavours of REST backends or local storage.
 
