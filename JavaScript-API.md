@@ -46,14 +46,14 @@ Adds an event handler function. Code example:
 
 Annotorious issues the following events:
 
-* _onMouseOverMedia(event)_
-* _onMouseOutOfMedia(event)_
-* _onMouseOverAnnotation(event)_
-* _onMouseOutOfAnnotation(event)_
-* _onSelectionStarted(event)_
-* _onSelectionCanceled(event)_
-* _onSelectionCompleted(event)_
-* _onSelectionChanged(event)_
-* _beforePopupHide(popup)_
-* _onAnnotationRemoved(annotation)_
-* _onAnnotationCreated(annotation)_
+* _onMouseOverMedia(event)_ - fired when the mouse enters an annotatable image
+* _onMouseOutOfMedia(event)_ - fired when the mouse enters an annotatable image
+* _onMouseOverAnnotation(event)_ - fired when the mouse enters an annotation
+* _onMouseOutOfAnnotation(event)_ - fired when the mouse leaves an annotation
+* _onSelectionStarted(event)_ - fired when the user has started a selection on an image
+* _onSelectionCanceled(event)_ - fired when the user has canceled a selection on an image
+* _onSelectionCompleted(event)_ - fired when the user has completed a selection
+* _onSelectionChanged(event)_ - fired when the user has changed a selection
+* _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
+* _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
+* _onAnnotationCreated(annotation)_ - fired when an annotation was created
