@@ -7,11 +7,11 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * __anno.removeAnnotation(annotation)__
 * __anno.addHandler(type, handler)__
 
-## ``anno.getAnnotations(opt_image_src)`` 
+## anno.getAnnotations(opt_image_src)
 
 Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable elements on the page. If set to a specific image URL, only the annotations on that image will be returned.
 
-## ``anno.addAnnotation(annotation)``
+## anno.addAnnotation(annotation)
 
 Adds an annotation. Create your annotation as an object literal, according to the following example:
 
@@ -32,7 +32,7 @@ Adds an annotation. Create your annotation as an object literal, according to th
      }
    });
    
-## ``anno.removeAnnotation(annotation)``
+## anno.removeAnnotation(annotation)
  
 Removes an annotation from the page.
 
