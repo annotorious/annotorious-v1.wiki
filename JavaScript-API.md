@@ -30,7 +30,6 @@ Adds an annotation. Create your annotation as an object literal, according to th
         /** The shape geometry **/
         geometry : { x : 10, y: 10, width : 40, height: 60 }
      }
-   });
    
 ## anno.removeAnnotation(annotation)
  
