@@ -48,8 +48,8 @@ Annotorious issues the following events:
 
 * _onMouseOverMedia(event)_
 * _onMouseOutOfMedia(event)_
-* _onMouseOverAnnotation(annotation)_
-* _onMouseOutOfAnnotation(annotation)_
+* _onMouseOverAnnotation(event)_
+* _onMouseOutOfAnnotation(event)_
 * _onSelectionStarted(event)_
 * _onSelectionCanceled(event)_
 * _onSelectionCompleted(event)_
