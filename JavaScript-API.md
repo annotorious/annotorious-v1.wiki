@@ -35,7 +35,7 @@ Adds an annotation. Create your annotation as an object literal, according to th
  
 Removes an annotation from the page.
 
-## ``anno.addHandler(type, handler)``
+## anno.addHandler(type, handler)
 
 Adds an event handler function. Code example:
 
