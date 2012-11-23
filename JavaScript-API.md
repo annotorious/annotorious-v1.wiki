@@ -1,14 +1,21 @@
 # JavaScript API (Work in Progress!)
 
-Annotorious provides a JavaScript API you can use to add/remove/change annotations, hook into Annotorious' event lifecycle, etc. All functionality is exposed via a global ``anno`` object.
+Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following methods
 
-## Getting, Adding and Removing Annotations
+* anno.getAnnotations(opt_image_src)
+* anno.addAnnotation(annotation)
+* anno.removeAnnotation(annotation)
+* anno.addHandler(type, handler)
 
-    anno.getAnnotations(opt_image_src);
+## anno.getAnnotations(opt_image_src)
 
-Returns the annotations currently on the page. The return type is an array of annotations. Use the optional ``opt_image_src`` parameter to get only the annotations for the image with the specified URL.
+Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable elements on the page. If set to a specific image URL, only the annotations on that image will be returned.
 
-    anno.addAnnotation({
+## anno.addAnnotation(annotation)
+
+Adds an annotation. Create your annotation as an object literal, according to the following example:
+
+    var myAnnotation = {
       /** The URL of the image where the annotation should go **/
       src : 'http://www.example.com/myimage.jpg',
      
@@ -17,7 +24,7 @@ Returns the annotations currently on the page. The return type is an array of an
      
       /** The annotation shape **/
       shape : {
-        /** The shape type: 'Rectangle', 'Point' or 'Polygon' **/
+        /** The shape type **/
         type : 'Rectangle',
        
         /** The shape geometry **/
@@ -25,12 +32,29 @@ Returns the annotations currently on the page. The return type is an array of an
      }
    });
    
-Creates a new annotation and adds it to the page.
-
-    anno.removeAnnotation(annotation);
-    
+## anno.removeAnnotation(annotation)
+ 
 Removes an annotation from the page.
 
-## Annotorious Lifecycle Events
+## anno.addHandler(type, handler)
 
-TODO
+Adds an event handler function. Code example:
+
+    // Logs newly-created annotations to the console
+    anno.addHandler('onAnnotationCreated', function(annotation) {
+      console.log(annotation.text);
+    });
+
+Annotorious issues the following events:
+
+* onMouseOverMedia(event)
+* onMouseOutOfMedia(event)
+* onMouseOverAnnotation(annotation)
+* onMouseOutOfAnnotation(annotation)
+* onSelectionStarted(event)
+* onSelectionCanceled(event)
+* onSelectionCompleted(event)
+* onSelectionChanged(event)
+* beforePopupHide(event)
+* onAnnotationRemoved(annotation)
+* onAnnotationCreated(annotation)
