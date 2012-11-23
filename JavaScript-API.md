@@ -54,6 +54,6 @@ Annotorious issues the following events:
 * _onSelectionCanceled(event)_
 * _onSelectionCompleted(event)_
 * _onSelectionChanged(event)_
-* _beforePopupHide(event)_
+* _beforePopupHide(popup)_
 * _onAnnotationRemoved(annotation)_
 * _onAnnotationCreated(annotation)_
