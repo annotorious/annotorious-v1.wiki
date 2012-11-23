@@ -46,14 +46,14 @@ Adds an event handler function. Code example:
 
 Annotorious issues the following events:
 
-* onMouseOverMedia(event)
-* onMouseOutOfMedia(event)
-* onMouseOverAnnotation(annotation)
-* onMouseOutOfAnnotation(annotation)
-* onSelectionStarted(event)
-* onSelectionCanceled(event)
-* onSelectionCompleted(event)
-* onSelectionChanged(event)
-* beforePopupHide(event)
-* onAnnotationRemoved(annotation)
-* onAnnotationCreated(annotation)
+* _onMouseOverMedia(event)_
+* _onMouseOutOfMedia(event)_
+* _onMouseOverAnnotation(annotation)_
+* _onMouseOutOfAnnotation(annotation)_
+* _onSelectionStarted(event)_
+* _onSelectionCanceled(event)_
+* _onSelectionCompleted(event)_
+* _onSelectionChanged(event)_
+* _beforePopupHide(event)_
+* _onAnnotationRemoved(annotation)_
+* _onAnnotationCreated(annotation)_
