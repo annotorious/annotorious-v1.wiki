@@ -50,10 +50,10 @@ Annotorious issues the following events:
 * _onMouseOutOfMedia(event)_ - fired when the mouse leaves an annotatable area
 * _onMouseOverAnnotation(event)_ - fired when the mouse enters an annotation
 * _onMouseOutOfAnnotation(event)_ - fired when the mouse leaves an annotation
-* _onSelectionStarted(event)_ - fired when the user has started a selection on an image
-* _onSelectionCanceled(event)_ - fired when the user has canceled a selection on an image
-* _onSelectionCompleted(event)_ - fired when the user has completed a selection
-* _onSelectionChanged(event)_ - fired when the user has changed a selection
+* _onSelectionStarted(event)_ - fired when the user starts a selection
+* _onSelectionCanceled(event)_ - fired when the user cancels a selection (not available on all selection tools)
+* _onSelectionCompleted(event)_ - fired when the user completes a selection
+* _onSelectionChanged(event)_ - fired when the user changed a selection
 * _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
 * _onAnnotationCreated(annotation)_ - fired when an annotation was created
