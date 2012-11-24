@@ -46,8 +46,8 @@ Adds an event handler function. Code example:
 
 Annotorious issues the following events:
 
-* _onMouseOverMedia(event)_ - fired when the mouse enters an annotatable area
-* _onMouseOutOfMedia(event)_ - fired when the mouse leaves an annotatable area
+* _onMouseOverItem(event)_ - fired when the mouse enters an annotatable item
+* _onMouseOutOfItem(event)_ - fired when the mouse leaves an annotatable item
 * _onMouseOverAnnotation(event)_ - fired when the mouse enters an annotation
 * _onMouseOutOfAnnotation(event)_ - fired when the mouse leaves an annotation
 * _onSelectionStarted(event)_ - fired when the user starts a selection
