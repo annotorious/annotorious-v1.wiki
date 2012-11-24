@@ -1,6 +1,6 @@
 # JavaScript API
 
-Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following API methods
+Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following methods
 
 * _anno.addAnnotation(annotation)_
 * _anno.addHandler(type, handler)_
