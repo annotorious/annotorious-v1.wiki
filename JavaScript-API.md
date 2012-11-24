@@ -2,14 +2,12 @@
 
 Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following API methods
 
-* _anno.getAnnotations(opt_image_src)_
 * _anno.addAnnotation(annotation)_
-* _anno.removeAnnotation(annotation)_
 * _anno.addHandler(type, handler)_
-
-## anno.getAnnotations(opt_image_src)
-
-Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable elements on the page. If set to a specific image URL, only the annotations on that image will be returned.
+* _anno.addPlugin(pluginName, opt_config_options)_
+* _anno.getAnnotations(opt_image_src)_
+* _anno.makeAnnotatable(item)_
+* _anno.removeAnnotation(annotation)_
 
 ## anno.addAnnotation(annotation)
 
@@ -30,10 +28,6 @@ Adds an annotation. Create your annotation as an object literal, according to th
         /** The shape geometry **/
         geometry : { x : 10, y: 10, width : 40, height: 60 }
      }
-   
-## anno.removeAnnotation(annotation)
- 
-Removes an annotation from the page.
 
 ## anno.addHandler(type, handler)
 
@@ -56,4 +50,20 @@ Annotorious issues the following events:
 * _onSelectionChanged(event)_ - fired when the user changed a selection
 * _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
-* _onAnnotationCreated(annotation)_ - fired when an annotation was created
+* _onAnnotationCreated(annotation)_ - fired when an annotation was created   
+
+## anno.addPlugin(pluginName, opt_config_options)
+
+TODO
+
+## anno.getAnnotations(opt_image_src)
+
+Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable elements on the page. If set to a specific image URL, only the annotations on that image will be returned.
+
+## anno.makeAnnotatable(item)
+
+TODO
+
+## anno.removeAnnotation(annotation)
+ 
+Removes an annotation from the page.
