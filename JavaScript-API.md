@@ -58,13 +58,12 @@ Registers a plugin. For more information, see the [Plugins Wiki page](/annotorio
 
 ## anno.getAnnotations(opt_image_src)
 
-Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable elements on the page. If set to a specific image URL, only the annotations on that image will be returned.
+Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable items on the page. If set to a specific item URL, only the annotations on that item will be returned.
 
 ## anno.makeAnnotatable(item)
 
 Makes an item on the screen annotatable (if there is a module available supporting the item format). You can
-use this method as an alternative to CSS-based activation. It works just the same way, and is simply there for
-convenience.
+use this method as an alternative to CSS-based activation. It works just the same way, and is simply there for convenience, and to prepare for (future) item formats that technically don't support CSS-based activation (such as Web maps).
 
 ## anno.removeAnnotation(annotation)
  
