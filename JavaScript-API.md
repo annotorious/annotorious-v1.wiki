@@ -50,11 +50,11 @@ Annotorious issues the following events:
 * _onSelectionChanged(event)_ - fired when the user changed a selection
 * _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
-* _onAnnotationCreated(annotation)_ - fired when an annotation was created   
+* _onAnnotationCreated(annotation)_ - fired when an annotation was created
 
 ## anno.addPlugin(pluginName, opt_config_options)
 
-TODO
+Registers a plugin. For more information, see the [Plugins Wiki page](/annotorious/annotorious/wiki/Plugins).
 
 ## anno.getAnnotations(opt_image_src)
 
@@ -62,7 +62,9 @@ Returns the current annotations. ``opt_image_src`` is optional. If omitted, the 
 
 ## anno.makeAnnotatable(item)
 
-TODO
+Makes an item on the screen annotatable (if there is a module available supporting the item format). You can
+use this method as an alternative to CSS-based activation. It works just the same way, and is simply there for
+convenience.
 
 ## anno.removeAnnotation(annotation)
  
