@@ -22,7 +22,7 @@ Example:
 Once you have linked Annotorious into your Web page, you need to tell it which images should be annotatable.
 There are two ways you can do this:
 
-__Option 1.__ Add a CSS class called ``annotatable`` to the image. This is the easiest way to add annotation functionality, and I'd always recommend using this approach unless your page loadeds images dynamically via JavaScript.
+__Option 1.__ Add a CSS class called ``annotatable`` to the image. This is the easiest way to add annotation functionality, and I'd always recommend using this approach unless your page loadeds images dynamically via JavaScript, after the page has loaded.
 
 Example:
 
