@@ -55,7 +55,7 @@ Example:
       </body>
     </html>
 
-## How Do I Enable Annotation for an OpenLayers-Based Web Map
+## How Do I Enable Annotation for an OpenLayers-Based Web Map?
 
 The Annotorious OpenLayers module is still under development. Watch this space!
 
