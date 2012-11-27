@@ -10,6 +10,13 @@ _standalone_ in the name.
 * Link the __Annotorious CSS file__ into the &lt;head&gt; of your Web pages
 * Link the __Annotorious JavaScript__ file into the &lt;head&gt; of your Web pages
 
+Example:
+
+    <head>
+      <link rel="stylesheet" type="text/css" href="css/annotorious.css" />
+      <script type="text/javascript" src="annotorious.min.js"></script>
+    </head>
+
 ## How Do I Enable Annotation for an Image on My Page?
 
 Once you have linked Annotorious into your Web page, you need to tell it which images should be annotatable.
