@@ -47,10 +47,12 @@ Example:
         <link rel="stylesheet" type="text/css" href="css/annotorious.css" />
         <script type="text/javascript" src="annotorious.min.js"></script>
         <script>
-          anno.makeAnnotatable(document.getElementById('myImage'));
+          function init() {
+            anno.makeAnnotatable(document.getElementById('myImage')); 
+          }
         </script>
       </head>      
-      <body>
+      <body onload="init();">
         <img src="example.jpg" id="myImage" />
       </body>
     </html>
