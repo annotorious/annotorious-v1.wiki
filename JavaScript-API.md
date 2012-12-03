@@ -21,13 +21,13 @@ Adds an annotation. Create your annotation as an object literal, according to th
       text : 'My annotation',
      
       /** The annotation shape **/
-      shape : {
+      shapes : [{
         /** The shape type **/
         type : 'Rectangle',
        
         /** The shape geometry **/
         geometry : { x : 10, y: 10, width : 40, height: 60 }
-     }
+     }]
 
 ## anno.addHandler(type, handler)
 
