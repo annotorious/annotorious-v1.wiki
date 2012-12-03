@@ -24,6 +24,9 @@ Adds an annotation. Create your annotation as an object literal, according to th
       shapes : [{
         /** The shape type **/
         type : 'Rectangle',
+ 
+        /** 'pixel' is currently the only supported unit type
+        units: 'pixel',
        
         /** The shape geometry **/
         geometry : { x : 10, y: 10, width : 40, height: 60 }
