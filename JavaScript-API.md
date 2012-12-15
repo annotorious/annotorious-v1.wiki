@@ -23,12 +23,39 @@ Adds an annotation. Create your annotation as an object literal, according to th
       /** The annotation shape **/
       shapes : [{
         /** The shape type **/
-        type : 'Rectangle',
+        type : 'rect',
+        
+        /** The shape geometry (relative coordinates) **/
+        geometry : { x : 0.1, y: 0.1, width : 0.4, height: 0.3 }
+     }]
+
+Some notes on annotation shapes:
+
+* Although the ``shapes`` field requires an array of shapes, Annotorious will only use
+  the first shape in the array, and disregard all others. (The array is there for future use,
+  and for reasons of compatibility with other annotation systems.)
+* Currently, ``rect`` (rectangle) is the only supported shape type.
+* Per default, Annotorious uses a normalized coordinate system. The example above represents
+  a rectangle that starts at a horizontal (vertical) distance of 10% of the image's width (height); 
+  has a width of 40% of the image's width; and a height of 30% of the image's height. 
+* Optionally, you can also express geometry coordinates in pixel units. See below for an example:
+
+    var myAnnotation = {
+      /** The URL of the image where the annotation should go **/
+      src : 'http://www.example.com/myimage.jpg',
+     
+      /** The annotation text **/
+      text : 'My annotation',
+     
+      /** The annotation shape **/
+      shapes : [{
+        /** The shape type **/
+        type : 'rect',
  
-        /** 'pixel' is currently the only supported unit type **/
+        /** 'units' is required unless you want to use relative coordinates! **/
         units: 'pixel',
        
-        /** The shape geometry **/
+        /** The shape geometry (pixel coordinates) **/
         geometry : { x : 10, y: 10, width : 40, height: 60 }
      }]
 
