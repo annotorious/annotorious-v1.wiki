@@ -9,7 +9,7 @@ Plugins enable you to modify and extend Annotorious in all sorts of ways. Right 
   (90% complete). A typical use case for this would be to connect different types of
   storage backends, such as different flavours of REST backends or local storage.
 
-* Add __additional selection tools and shape types__, such as freehand selection (50% complete).
+* Add __additional selection tools and shape types__, such as freehand selection (80% complete).
 
 ## Example 1: Hello World
 
@@ -22,9 +22,9 @@ a _Hello World_ message, and the number of characters of the annotation text.
       // Add initialization code here, if needed (or just skip this method if not)
     }
 
-    annotorious.plugin.HelloWorldPlugin.prototype.onInitPopup = function(popup) {
+    annotorious.plugin.HelloWorldPlugin.prototype.onInitAnnotator = function(annotator) {
       // A Field can be an HTML string or a function(annotation) that returns a string
-      popup.addField(function(annotation) { 
+      annotator.popup.addField(function(annotation) { 
         return '<em>Hello World: ' + annotation.text.length + ' chars</em>'
       });
     }
