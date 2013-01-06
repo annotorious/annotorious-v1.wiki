@@ -30,18 +30,17 @@ Adds an annotation. Create your annotation as an object literal, according to th
       }]
     } 
 
-Some notes on annotation shapes:
+__Some notes on annotation shapes:__
 
-* Although the ``shapes`` field requires an array of shapes, Annotorious will only use
-  the first shape in the array, and disregard all others. (The array is there for future use,
+* Although the ``shapes`` field requires an array of shapes, Annotorious currently uses
+  the first shape in the array __only__. All other shapes are disregarded. (The array is there for future use,
   and for reasons of compatibility with other annotation systems.)
 * Currently, ``rect`` (rectangle) is the only supported shape type.
 * Per default, Annotorious uses a normalized coordinate system. The example above represents
   a rectangle that starts at a horizontal (vertical) distance of 10% of the image's width (height); 
   has a width of 40% of the image's width; and a height of 30% of the image's height. 
 
-
-Optionally, you can also express geometry coordinates in pixel units. See below for an example:
+__Using pixel coordinates:__ optionally, you can also express geometry coordinates in pixel units. See below for an example:
 
     var myAnnotation = {
       /** The URL of the image where the annotation should go **/
@@ -62,6 +61,13 @@ Optionally, you can also express geometry coordinates in pixel units. See below 
         geometry : { x : 10, y: 10, width : 40, height: 60 }
       }]
     }
+
+__Making annotations 'ready-only'__: in most cases, you probably don't want users to be able to delete or edit the
+annotations you have added via the API. You can easily make them 'read-only' by adding an additional field to the object literal:
+
+    editable : false
+
+If this field is set to false, there will be no _delete_ icon in the annotation popup.
 
 ## anno.addHandler(type, handler)
 
