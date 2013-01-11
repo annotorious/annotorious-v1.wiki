@@ -8,7 +8,6 @@ This page lists the major upcoming TODOs for Annotorious. There may be some over
 * Point selection plugin
 * Attach storage according to [OKFN Annotator Store](http://github.com/okfn/annotator/wiki/Storage protocol)
 * Should we add the stylesheet via JS? Would make Annotorious integration a 1-liner!
-* Make Annotorious work on pages with dynamically loaded images (e.g. image carousels)
 * Editing of existing annotations
 * Make selection move/resizable after it is created
 * Implement freehand draw selection
@@ -16,6 +15,7 @@ This page lists the major upcoming TODOs for Annotorious. There may be some over
 * Leaflet.js support
 * Make soft fade effects work on Internet Explorer
 * Add support for the [toponym selection tool](http://github.com/rsimon/toponymotator)
+* ~~Make Annotorious work on pages with dynamically loaded images (e.g. image carousels)~~ __DONE__
 * ~~Annotorious event system needs a little pruning/cleanup~~ __DONE__
 * ~~Cleanup CSS class naming~~ __DONE__
 * ~~Expose the most relevant JS methods to the outside world~~ __DONE__
