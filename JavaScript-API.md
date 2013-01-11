@@ -8,6 +8,7 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.getAnnotations(opt_image_src)_
 * _anno.makeAnnotatable(item)_
 * _anno.removeAnnotation(annotation)_
+* _anno.setSelectionEnabled(enabled)_
 
 ## anno.addAnnotation(annotation)
 
@@ -108,3 +109,7 @@ use this method as an alternative to CSS-based activation. It works just the sam
 ## anno.removeAnnotation(annotation)
  
 Removes an annotation from the page.
+
+## anno.setSelectionEnabled(enabled)
+
+En- or disables selection funtionality alltogether. Use this to create 'read-only' annotated images.
