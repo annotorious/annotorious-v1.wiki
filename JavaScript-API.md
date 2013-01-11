@@ -112,4 +112,4 @@ Removes an annotation from the page.
 
 ## anno.setSelectionEnabled(enabled)
 
-Disables (``setSelectionEnabled(false)``) or enables (``setSelectionEnabled(true)`` - default state) the creation of new annotations alltogether. The typical use case for this is 'read-only' annotated images. I.e. if you want to add some pre-defined annotations using ``anno.addAnnotation`` without the user being able to add or change anything.
+Disables (``anno.setSelectionEnabled(false)``) or enables (``anno.setSelectionEnabled(true)`` - default state) the creation of new annotations alltogether. The typical use case for this is 'read-only' annotated images. I.e. if you want to add some pre-defined annotations using ``anno.addAnnotation`` without the user being able to add or change anything.
