@@ -1,5 +1,6 @@
 # Annotorious Version History
 
+<!-- __Version 0.4__: HTML-formatted annotation text -->
 * __Version 0.3__ _January 08_: Updates to JavaScript API, format alignment with DigiLib, preparation for
   selector API.
 * __Version 0.2__ _November 26, 2012_: JavaScript API, internal revisions to prepare multi-module support.
