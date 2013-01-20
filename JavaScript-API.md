@@ -107,8 +107,11 @@ Returns the current annotations. ``opt_image_src`` is optional. If omitted, the 
 ## anno.highlightAnnotation(annotation)
 
 Highlights the specified annotation, just as if the mouse pointer was hovering over it. The annotation
-will remain highlighted until __either__ the user moves the mouse over another annotation, __or__ another
-annotation is highlighted via _anno.highlightAnnotation_. 
+will remain highlighted until one of these conditions is met:
+
+* The user moves the mouse into, and out of the annotation
+* The user moves the mouse over another annotation
+* Another annotation is highlighted via _anno.highlightAnnotation_ 
 
 ## anno.makeAnnotatable(item)
 
