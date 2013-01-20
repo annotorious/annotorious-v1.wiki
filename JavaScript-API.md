@@ -6,6 +6,7 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.addHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
 * _anno.getAnnotations(opt_image_src)_
+* _anno.highlightAnnotation(annotation)_
 * _anno.makeAnnotatable(item)_
 * _anno.removeAnnotation(annotation)_
 * _anno.setSelectionEnabled(enabled)_
@@ -102,6 +103,12 @@ Registers a plugin. For more information, see the [Plugins Wiki page](/annotorio
 ## anno.getAnnotations(opt_image_src)
 
 Returns the current annotations. ``opt_image_src`` is optional. If omitted, the method call will return all annotations, on all annotatable items on the page. If set to a specific item URL, only the annotations on that item will be returned.
+
+## anno.highlightAnnotation(annotation)
+
+Highlights the specified annotation, just as if the mouse pointer was hovering over it. The annotation
+will remain highlighted until __either__ the user moves the mouse over another annotation, __or__ another
+annotation is highlighted via _anno.highlightAnnotation_. 
 
 ## anno.makeAnnotatable(item)
 
