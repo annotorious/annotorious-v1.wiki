@@ -111,6 +111,8 @@ will remain highlighted until one of these conditions is met:
 
 * The user moves the mouse into, and out of the annotation
 * The user moves the mouse over another annotation
+* The highlight is removed by calling this method with an empty parameter, e.g.
+  _anno.highlightAnnotation()_ or _anno.highlightAnnotation(undefined)_
 * Another annotation is highlighted via _anno.highlightAnnotation_ 
 
 ## anno.makeAnnotatable(item)
