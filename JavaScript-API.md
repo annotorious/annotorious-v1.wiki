@@ -2,7 +2,7 @@
 
 Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following methods
 
-* _anno.addAnnotation(annotation)_
+* _anno.addAnnotation(annotation, opt_replace)_
 * _anno.addHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
 * _anno.getAnnotations(opt_image_src)_
@@ -10,9 +10,11 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.removeAnnotation(annotation)_
 * _anno.setSelectionEnabled(enabled)_
 
-## anno.addAnnotation(annotation)
+## anno.addAnnotation(annotation, opt_replace)
 
-Adds an annotation. Create your annotation as an object literal, according to the following example:
+Adds a new annotation, or replaces an existing annotation with a new annotation. (In the latter case, the parameter _opt\_replace_ must be the existing annotation.) 
+
+Create the new annotation as an object literal, according to the following example:
 
     var myAnnotation = {
       /** The URL of the image where the annotation should go **/
