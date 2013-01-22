@@ -2,7 +2,7 @@
 
 This page lists the major upcoming TODOs for Annotorious. There may be some overlap with the [issues listed in our issue tracker](https://github.com/annotorious/annotorious/issues?state=open). But in general, this page is more about general 'housekeeping' issues to be addressed at some point, as well as longer-term roadmap issues (whereas the issues in the tracker are usually immediate bugs or upcoming enhancements). 
 
-* Cleanup coordinate handling - be consistent with the use of x/y, {x:x, y:y}, and geom.Point (i.e.: pick one!)
+* Decent unit testing!!
 * OpenLayers module (80% finished!)
 * Polygon selection plugin (50% finished!)
 * Point selection plugin
