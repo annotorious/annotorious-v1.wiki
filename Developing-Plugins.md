@@ -6,7 +6,7 @@ Plugins enable you to modify and extend Annotorious in all sorts of ways. Right 
   (Also see [similar plugins for the Annotator Web annotation system](https://github.com/okfn/annotator/tree/master/src/plugin) for reference.)
 
 * __Hook into the Annotorious event lifecycle__, e.g. intercept annotation 'create' and 'remove' events
-  (90% complete). A typical use case for this would be to connect different types of
+  (100% complete). A typical use case for this would be to connect different types of
   storage backends, such as different flavours of REST backends or local storage.
 
 * Add __additional selection tools and shape types__, such as freehand selection (80% complete).
