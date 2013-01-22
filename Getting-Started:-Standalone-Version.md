@@ -1,6 +1,6 @@
 # Getting Started - Standalone Version
 
-Release packages for the latest versions of Annotorious are available [here]http://yuma-js.github.com/yuma2.html).
+Release packages for the latest versions of Annotorious are available [here](http://yuma-js.github.com/yuma2.html).
 
 ## How Do I Add Annotorious to My Web Page?
 
