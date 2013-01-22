@@ -1,6 +1,6 @@
 # Developers
 
-Annotorious makes heavy use of the [Google Closure Library](http://developers.google.com/closure/) underneath the hood. This might take a little bit of getting used to if you haven't worked with Closure before. But other than that, Annotorious is just plain old JavaScript.
+Annotorious makes heavy use of the [Google Closure Library](http://developers.google.com/closure/) underneath the hood. This might take a little bit of getting used to if you haven't worked with this library before. But other than that, Annotorious is just plain old JavaScript.
 
 To get started quickly, I recommend using the [plovr](http://plovr.com/) build tool. plovr includes all necessary Closure library dependencies, and is packaged into the Annotorious source code project in the ``plovr`` folder. So __there's no need for a separate download or installation__. The only pre-requisite is that you need to have Java installed on your system.
 
