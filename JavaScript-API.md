@@ -95,6 +95,7 @@ Annotorious issues the following events:
 * _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
 * _onAnnotationCreated(annotation)_ - fired when an annotation was created
+* _onAnnotationUpdated(annotation)_ - fired when an existing annotation was edited/updated
 
 ## anno.addPlugin(pluginName, opt_config_options)
 
