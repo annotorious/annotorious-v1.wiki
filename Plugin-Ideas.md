@@ -1,2 +1,2 @@
-* Support for replies (issue #xx)
-* Google Drive as backend (issue #xx)
+* Support for replies (issue #34)
+* Google Drive as backend (issue #38)
