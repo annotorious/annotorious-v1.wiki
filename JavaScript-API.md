@@ -5,9 +5,10 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.addAnnotation(annotation, opt_replace)_
 * _anno.addHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
-* _anno.getAnnotations(opt_item_src)_
+* _anno.getAnnotations(opt_item_url)_
 * _anno.highlightAnnotation(annotation)_
 * _anno.makeAnnotatable(item)_
+* _anno.removeAll(opt_item_url)_
 * _anno.removeAnnotation(annotation)_
 * _anno.setSelectionEnabled(enabled)_
 
@@ -101,9 +102,9 @@ Annotorious issues the following events:
 
 Registers a plugin. For more information, see the [Plugins Wiki page](/annotorious/annotorious/wiki/Plugins).
 
-## anno.getAnnotations(opt_item_src)
+## anno.getAnnotations(opt_item_url)
 
-Returns the current annotations. ``opt_item_src`` is optional. If omitted, the method call will return all annotations, on all annotatable items on the page. If set to a specific item URL, only the annotations on that item will be returned.
+Returns the current annotations. ``opt_item_url`` is optional. If omitted, the method call will return all annotations, on all annotatable items on the page. If set to a specific item URL, only the annotations on that item will be returned.
 
 ## anno.highlightAnnotation(annotation)
 
@@ -120,6 +121,11 @@ will remain highlighted until one of these conditions is met:
 
 Makes an item on the screen annotatable (if there is a module available supporting the item format). You can
 use this method as an alternative to CSS-based activation. It works just the same way, and is simply there for convenience, and to prepare for (future) item formats that technically don't support CSS-based activation (such as Web maps).
+
+## anno.removeAll(opt_item_url)
+
+Removes all annotations. If the optional parameter ``opt_item_url`` is set, only the annotations on the
+specified item will be removed. Otherwise all annotations on all items on the page will be removed.
 
 ## anno.removeAnnotation(annotation)
  
