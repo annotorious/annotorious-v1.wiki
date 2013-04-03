@@ -1,6 +1,6 @@
 # Annotorious Version History
 
-* __Version 0.4__ _April 03, 2013: editable annotations, various extensions to JavaScript API, support for 
+* __Version 0.4__ _April 03, 2013_: editable annotations, various extensions to JavaScript API, support for 
   HTML tags in annotation text (with sanitization), support for resized images, various bugfixes.
 * __Version 0.3__ _January 08, 2013_: Updates to JavaScript API, format alignment with DigiLib, 
   preparation for selector API.
