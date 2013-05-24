@@ -105,6 +105,8 @@ Annotorious issues the following events:
 * _onSelectionCompleted(event)_ - fired when the user completes a selection
 * _onSelectionChanged(event)_ - fired when the user changed a selection
 * _beforePopupHide(popup)_ - fired just before the annotation info popup window hides
+* _beforeAnnotationRemoved(annotation)_ - fired before an annotation is removed (Note: it is possible
+  to prevent annotation removal by returning _false_ from the handler method!)
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
 * _onAnnotationCreated(annotation)_ - fired when an annotation was created
 * _onAnnotationUpdated(annotation)_ - fired when an existing annotation was edited/updated
