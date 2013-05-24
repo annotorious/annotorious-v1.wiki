@@ -2,15 +2,26 @@
 
 Annotorious provides a JavaScript API you can use to get, add or remove annotations, and hook into the Annotorious event lifecycle. All functionality is exposed via the global _anno_ object. The _anno_ object has the following methods
 
+* _anno.activateSelector(opt_item_url_or_callback, opt_callback)_
 * _anno.addAnnotation(annotation, opt_replace)_
 * _anno.addHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
 * _anno.getAnnotations(opt_item_url)_
+* _anno.hideAnnotations(opt_item_url)_
+* _anno.hideSelectionWidget(opt_item_url)_
 * _anno.highlightAnnotation(annotation)_
 * _anno.makeAnnotatable(item)_
 * _anno.removeAll(opt_item_url)_
 * _anno.removeAnnotation(annotation)_
-* _anno.setSelectionEnabled(enabled)_
+* _anno.showAnnotations(opt_item_url)_
+* _anno.showSelectionWidget(opt_item_url)_
+
+## anno.activateSelector(opt_item_url_or_callback, opt_callback)
+
+__NOTE: this method is currently only relevant for the OpenLayers module. Feel free to ignore in
+case you are only using the standard image annotation features of Annotorious.__
+
+Manually actives the selector. The selector can be activated on a specific item or globally, on all items (which serves mainly as a shortcut for pages where there is only one annotatable item). The function can take a callback function as parameter, which will be called when the selector is deactivated again.
 
 ## anno.addAnnotation(annotation, opt_replace)
 
@@ -105,6 +116,16 @@ Registers a plugin. For more information, see the [Plugins Wiki page](/annotorio
 ## anno.getAnnotations(opt_item_url)
 
 Returns the current annotations. ``opt_item_url`` is optional. If omitted, the method call will return all annotations, on all annotatable items on the page. If set to a specific item URL, only the annotations on that item will be returned.
+
+## anno.hideAnnotations(opt_item_url)
+
+Hides existing annotations on all, or a specific item.
+
+## anno.hideSelectionWidget(opt_item_url)
+
+Disables the selection widget (the small tooltip in the upper left corner which says "Click and Drag to 
+Annotate"), thus preventing users from creating new annotations.The selection widget can be hidden on a
+specific item or globally, on all annotatable items on the page.
 
 ## anno.highlightAnnotation(annotation)
 
