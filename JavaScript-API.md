@@ -124,8 +124,11 @@ Hides existing annotations on all, or a specific item.
 ## anno.hideSelectionWidget(opt_item_url)
 
 Disables the selection widget (the small tooltip in the upper left corner which says "Click and Drag to 
-Annotate"), thus preventing users from creating new annotations.The selection widget can be hidden on a
-specific item or globally, on all annotatable items on the page.
+Annotate"), thus preventing users from creating new annotations alltogether. The typical use case for this
+is 'read-only' annotated images. I.e. if you want to add some pre-defined annotations using
+anno.addAnnotation without the user being able to add or change anything.
+
+The selection widget can be hidden on a specific item or globally, on all annotatable items on the page.
 
 ## anno.highlightAnnotation(annotation)
 
@@ -152,6 +155,11 @@ specified item will be removed. Otherwise all annotations on all items on the pa
  
 Removes an annotation from the page.
 
-## anno.setSelectionEnabled(enabled)
+## anno.showAnnotations(opt_item_url)
 
-Disables (``anno.setSelectionEnabled(false)``) or enables (``anno.setSelectionEnabled(true)`` - default state) the creation of new annotations alltogether. The typical use case for this is 'read-only' annotated images. I.e. if you want to add some pre-defined annotations using ``anno.addAnnotation`` without the user being able to add or change anything.
+Shows existing annotations on all, or a specific item (if they were hidden using _anno.hideAnnotations_).
+
+## anno.showSelectionWidget(opt_item_url)
+
+Enables the selection widget (the small tooltip in the upper left corner which says "Click and Drag to Annotate"), thus enabling users to creating new annotations. (Per default, the selection widget is 
+enabled.)
