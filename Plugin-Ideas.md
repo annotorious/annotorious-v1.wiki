@@ -6,3 +6,7 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
   add-ons.
 * __Google Drive as backend (issue #38)__. A possible 'cloud' backend for Annotorious based on the [Google
   Drive API](https://developers.google.com/drive/v2/reference/)?
+* __Dropbox as a backend (issue #63)__. Problem: users want to use Annotorious but don't have the
+  infrastructure or technical skills to run a back-end. Possible Solution: a "Dropbox" plug-in that stores
+  all created annotations in a (shared) Dropbox folder. See [this article on dropbox.js for a similar
+  example](https://tech.dropbox.com/2012/08/some-love-for-javascript-applications-2/)
