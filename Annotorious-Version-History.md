@@ -1,5 +1,6 @@
 # Annotorious Version History
 
+* __Version 0.5__ _June 20, 2013_: bugfixes, API extensions, OpenLayers support
 * __Version 0.4__ _April 03, 2013_: editable annotations, various extensions to JavaScript API, support for 
   HTML tags in annotation text (with sanitization), support for resized images, new 'dark' CSS theme, various
   bugfixes. IMO the first truly stable, feature-complete version. Should be v1.0, really ;-)
