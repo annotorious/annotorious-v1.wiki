@@ -8,13 +8,13 @@ __Please note that at the moment, plugins are only supported in the standalone v
 
 ## Available Plugins
 
-### Parse Plugin
+* __Parse Plugin.__  A cloud storage plugin to store annotations on the [Parse.com platform]
+  (http://parse.com) hosting service. Kindly contributed by [@dommmel](http://twitter.com/dommmel), and
+  available [here](http://github.com/dommmel/annotorious-parse-plugin).
 
-A cloud storage plugin to store annotations on the [Parse.com platform](http://parse.com) hosting service. Kindly contributed by [@dommmel](http://twitter.com/dommmel), and available [here](http://github.com/dommmel/annotorious-parse-plugin).
-
-### ElasticSearch Plugin
-
-The _ElasticSearch Plugin_ can be used to persist annotations in a vanilla [ElasticSearch](http://www.elasticsearch.org/) installation. It is currently in an alpha state and available [here](http://github.com/annotorious/annotorious-elasticsearch-plugin).
+* __ElasticSearch Plugin.__ The _ElasticSearch Plugin_ can be used to persist annotations in a vanilla
+  [ElasticSearch](http://www.elasticsearch.org/) installation. It is currently in an alpha state and 
+  available [here](http://github.com/annotorious/annotorious-elasticsearch-plugin).
 
 ## Creating Your Own Plugins
 
