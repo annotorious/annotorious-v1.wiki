@@ -8,7 +8,7 @@ __Please note that at the moment, plugins are only supported in the standalone v
 
 ### Parse Plugin
 
-A cloud storage plugin to store annotations on the [Parse.com platform](http://parse.com) hosting service. Kindly contributed by [@dommmel](http://twitter.com/dommmel) and available [here](http://github.com/dommmel/annotorious-parse-plugin).
+A cloud storage plugin to store annotations on the [Parse.com platform](http://parse.com) hosting service. Kindly contributed by [@dommmel](http://twitter.com/dommmel), and available [here](http://github.com/dommmel/annotorious-parse-plugin).
 
 ### ElasticSearch Plugin
 
