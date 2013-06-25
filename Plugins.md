@@ -6,6 +6,8 @@ Annotorious provides a simple plugin mechanism for extensions. You can add a plu
     
 __Please note that at the moment, plugins are only supported in the standalone version of Annotorious, not in the OKFN Annotator version!__
 
+## Available Plugins
+
 ### Parse Plugin
 
 A cloud storage plugin to store annotations on the [Parse.com platform](http://parse.com) hosting service. Kindly contributed by [@dommmel](http://twitter.com/dommmel), and available [here](http://github.com/dommmel/annotorious-parse-plugin).
