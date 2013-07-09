@@ -17,4 +17,5 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
   annotations, rather than just a single one. Technically, this is not (easily) possibly, since there
   is only one popup element that's shared among all annotations on an image. Practically, it also would
   not make much sense, since the image would just be cluttered. A possible workaround (to be implemented 
-  in this plugin) could be to place a number on each annotation, and then superimpose a numbered list.
+  in this plugin) could be to place a number on each annotation, and then superimpose a numbered list
+  somewhere.
