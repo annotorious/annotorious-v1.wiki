@@ -10,3 +10,5 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
   infrastructure or technical skills to run a back-end. Possible Solution: a "Dropbox" plug-in that stores
   all created annotations in a (shared) Dropbox folder. See [this article on dropbox.js for a similar
   example](https://tech.dropbox.com/2012/08/some-love-for-javascript-applications-2/)
+* __Highlight All__. It would be great to have an option to highlight (and show the text of) all annotations,
+  rather than just a single one. 
