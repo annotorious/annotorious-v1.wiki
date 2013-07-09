@@ -1,9 +1,12 @@
 Below is a list of potential future plugins for Annotorious. This is just a collection of all ideas that were collected over time (and doesn't necessarily mean we're planning - or will have the time - to do any of this). In case you are specifically interested in having (or coding!) anything from this list, or want to add a new idea, [contact me](mailto:rainer.simon@ait.ac.at). 
 
-* __Support for replies (issue #34)__. Very much needed. Reply-list (or -thread) functionality in the spirit
-  of the Annotator reply plugin.
-* __Heroku Backend__. A possible 'cloud' storage backend based on Heroku, specifically the MongoDB or CouchDB
-  add-ons.
+* __Support for replies (issue #34)__. Very much needed. Reply-list (or -thread) functionality in
+  the spirit of the Annotator reply plugin.
+* __Replies, part 2__. I recently stumbled across [moot](http://moot.it/), which is an embeddable
+  discussion platform (as it were). It would be interesting whether moot (or another service like it?)
+  could be embedded into Annotorious, to facilitate threaded discussion for annotations.
+* __Heroku Backend__. A possible 'cloud' storage backend based on Heroku, specifically the MongoDB
+  or CouchDB add-ons.
 * __Google Drive as backend (issue #38)__. A possible 'cloud' backend for Annotorious based on the [Google
   Drive API](https://developers.google.com/drive/v2/reference/)?
 * __Dropbox as a backend (issue #63)__. Problem: users want to use Annotorious but don't have the
