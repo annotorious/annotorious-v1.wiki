@@ -19,3 +19,7 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
   not make much sense, since the image would just be cluttered. A possible workaround (to be implemented 
   in this plugin) could be to place a number on each annotation, and then superimpose a numbered list
   somewhere.
+* __Export Annotated Image__. It would be nice if one could use Annotorious as an "authoring tool" to
+  annotate an image - and then have a button that exports the annotated image as a static HTML/JS snippet,
+  for standalone-publishing, embedding in a blog post, etc. This could be easily achieved through a
+  plugin that renders the snippet and exposes it for download as a [data URI](https://developer.mozilla.org/en-US/docs/data_URIs) or a [Blob](https://developer.mozilla.org/en-US/docs/Web/API/Blob).
