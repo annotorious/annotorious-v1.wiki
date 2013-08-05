@@ -13,6 +13,7 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.makeAnnotatable(item)_
 * _anno.removeAll(opt_item_url)_
 * _anno.removeAnnotation(annotation)_
+* _anno.reset()_
 * _anno.showAnnotations(opt_item_url)_
 * _anno.showSelectionWidget(opt_item_url)_
 
@@ -156,6 +157,13 @@ specified item will be removed. Otherwise all annotations on all items on the pa
 ## anno.removeAnnotation(annotation)
  
 Removes an annotation from the page.
+
+## anno.reset()
+
+Performs a 'hard reset' on Annotorious. This means all annotation features will be removed, and the page
+will be re-scanned for items with the 'annotatable' CSS class. (Note: this method could be handy in case you
+are working with JavaScript image carousels. Just make sure the images have 'annotatable' set, then
+reset Annotorious after each page flip.)
 
 ## anno.showAnnotations(opt_item_url)
 
