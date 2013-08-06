@@ -6,6 +6,7 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.addAnnotation(annotation, opt_replace)_
 * _anno.addHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
+* _anno.destroy(opt_item_url)_
 * _anno.getAnnotations(opt_item_url)_
 * _anno.hideAnnotations(opt_item_url)_
 * _anno.hideSelectionWidget(opt_item_url)_
@@ -115,6 +116,13 @@ Annotorious issues the following events:
 ## anno.addPlugin(pluginName, opt_config_options)
 
 Registers a plugin. For more information, see the [Plugins Wiki page](/annotorious/annotorious/wiki/Plugins).
+
+## anno.destroy(opt_item_url)
+
+Destroys annotation functionality on a specific item, or on all items on the page. Note that this
+method differs from ``anno.reset()`` (see below) insofar as ``destroy`` does not re-evaluate the
+``annotatable`` CSS attributes. What is destroyed, stays destroyed. (Until re-enabled through
+``anno.makeAnnotatable()``).
 
 ## anno.getAnnotations(opt_item_url)
 
