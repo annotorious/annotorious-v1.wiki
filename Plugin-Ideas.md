@@ -1,4 +1,4 @@
-Below is a list of potential future plugins for Annotorious. This is just a collection of all ideas that were collected over time (and doesn't necessarily mean we're planning - or will have the time - to do any of this). In case you are specifically interested in having (or coding!) anything from this list, or want to add a new idea, [contact me](mailto:rainer.simon@ait.ac.at). 
+Below is a list of potential future plugins for Annotorious. This is just a collection of all ideas that were collected over time (and doesn't necessarily mean we're planning - or will have the time - to do any of this). In case you are specifically interested in having (or coding!) anything from this list, or want to add a new idea, [drop us a line](http://groups.google.com/d/forum/annotorious). 
 
 * __Support for replies (issue #34)__. Very much needed. Reply-list (or -thread) functionality in
   the spirit of the Annotator reply plugin.
