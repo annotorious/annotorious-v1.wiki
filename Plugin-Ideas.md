@@ -3,8 +3,8 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
 * __Vanilla REST storage plugin__. Very much needed. A storage plugin that wraps the common code needed
   for plain JSON/REST storage of annotations. The plugin would assume a plain and simple REST API for
   GETting, POSTing, UPDATEing and DELETEing annotations and handle the client side stuff. It would also
-  assume that the server might, optionally, add 'username', 'avatar' and 'timestamp' fields to the 
-  response JSON, and add these fields to the popup bubbles appropriately. 
+  assume that the server might, optionally, add ``username``, ``avatar`` and ``timestamp`` fields to the 
+  response JSON, and add these fields to the popup bubbles appropriately if they exist. 
 * __Support for replies (issue #34)__. Very much needed as well. Reply-list (or -thread) functionality in
   the spirit of the Annotator reply plugin.
 * __Replies, part 2__. I recently stumbled across [moot](http://moot.it/), which is an embeddable
