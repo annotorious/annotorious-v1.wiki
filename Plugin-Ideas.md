@@ -1,6 +1,6 @@
 Below is a list of potential future plugins for Annotorious. This is just a collection of all ideas that were collected over time (and doesn't necessarily mean we're planning - or will have the time - to do any of this). In case you are specifically interested in having (or coding!) anything from this list, or want to add a new idea, [drop us a line](http://groups.google.com/d/forum/annotorious). 
 
-* Freehand drawing plugin. A plugin that adds a freehand selector. Should work on mobile as well.
+* __Freehand drawing plugin__. A plugin that adds a freehand selector. Should work on mobile as well.
 * __Vanilla REST storage plugin__. Very much needed. A storage plugin that wraps the common code needed
   for plain JSON/REST storage of annotations. The plugin would assume a plain and simple REST API for
   GETting, POSTing, UPDATEing and DELETEing annotations and handle the client side stuff. It would also
