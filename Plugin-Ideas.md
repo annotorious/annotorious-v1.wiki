@@ -21,8 +21,8 @@ Below is a list of potential future plugins for Annotorious. This is just a coll
   example](https://tech.dropbox.com/2012/08/some-love-for-javascript-applications-2/)
 * __Highlight All__. It would be great to have an option to highlight (and show the text of) all
   annotations, rather than just a single one. Technically, this is not (easily) possibly, since there
-  is only one popup element that's shared among all annotations on an image. Practically, it also would
-  not make much sense, since the image would just be cluttered. A possible workaround (to be implemented 
+  is only one popup element that's shared among all annotations on an image. Practically, it may also not
+  (always) make much sense, since the image would just be cluttered. A possible workaround (to be implemented 
   in this plugin) could be to place a number on each annotation, and then superimpose a numbered list
   somewhere.
 * __Export Annotated Image__. It would be nice if one could use Annotorious as an "authoring tool" to
