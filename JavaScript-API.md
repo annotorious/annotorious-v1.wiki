@@ -80,7 +80,7 @@ __Using pixel coordinates:__ optionally, you can also express geometry coordinat
       }]
     }
 
-__Making annotations 'ready-only'__: in most cases, you probably don't want users to be able to delete or edit the
+__Making annotations 'read-only'__: in most cases, you probably don't want users to be able to delete or edit the
 annotations you have added via the API. You can easily make them 'read-only' by adding an additional field to the object literal:
 
     editable : false
