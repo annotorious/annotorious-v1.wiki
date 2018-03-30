@@ -1,6 +1,6 @@
 # Getting Started
 
-Annotorious is available in two versions: as a standard 'standalone' version, and as a plugin for the [Annotator Web annotation system](http://okfnlabs.org/annotator/). Setup instructions are available here:
+Annotorious is available in two versions: as a standard 'standalone' version, and as a plugin for the [Annotator Web annotation system](http://okfnlabs.org/projects/annotator/). Setup instructions are available here:
 
 * [Getting Started with the Standalone Version of Annotorious](/annotorious/annotorious/wiki/Getting-Started:-Standalone-Version)
 * [Getting Started with the OKFN Annotator Plugin Version](/annotorious/annotorious/wiki/Getting-Started:-Annotator-Plugin)
