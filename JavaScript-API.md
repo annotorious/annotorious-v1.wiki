@@ -5,6 +5,7 @@ Annotorious provides a JavaScript API you can use to get, add or remove annotati
 * _anno.activateSelector(opt_item_url_or_callback, opt_callback)_
 * _anno.addAnnotation(annotation, opt_replace)_
 * _anno.addHandler(type, handler)_
+* _anno.removeHandler(type, handler)_
 * _anno.addPlugin(pluginName, opt_config_options)_
 * _anno.destroy(opt_item_url)_
 * _anno.getAnnotations(opt_item_url)_
@@ -112,6 +113,13 @@ Annotorious issues the following events:
 * _onAnnotationRemoved(annotation)_ - fired when an annotation is removed from an imgae
 * _onAnnotationCreated(annotation)_ - fired when an annotation was created
 * _onAnnotationUpdated(annotation)_ - fired when an existing annotation was edited/updated
+
+## anno.removeHandler(type, handler)
+
+Removes an the specific event handler function. Code example:
+
+    anno.removeHandler('onAnnotationCreated', handler);
+
 
 ## anno.addPlugin(pluginName, opt_config_options)
 
